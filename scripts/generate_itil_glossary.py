@@ -822,7 +822,8 @@ def build_body():
         "<section>"
         "<h2>Browse the glossary</h2>"
         '<nav class="gl-jump" aria-label="Jump to a category">' + jump + "</nav>"
-        '<p class="gl-flash"><a href="../tools.html">More free study tools \u2014 including the CISSP suite this one grew from \u2192</a></p>'
+        '<p class="gl-flash"><a href="itil-foundation-flashcards.html">Study these terms with flashcards &amp; exam-style practice questions \u2192</a>'
+        '<a href="../tools.html">More free study tools \u2014 including the CISSP suite this one grew from \u2192</a></p>'
         '<div class="gl-controls" id="gl-controls" hidden>'
         '<input class="gl-search" id="gl-search" type="search" '
         'placeholder="Search terms, definitions\u2026" aria-label="Search the glossary">'
